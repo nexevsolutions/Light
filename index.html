@@ -22,7 +22,7 @@ section{padding:105px 7%}.section-head{display:flex;justify-content:space-betwee
 .category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.category{position:relative;height:330px;overflow:hidden;background:#d4c7b1}.category img{height:100%;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:brightness(.88)}.category:hover img{transform:scale(1.07)}.category:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.62))}.category-label{position:absolute;z-index:1;left:22px;bottom:22px;color:white}.category-label small{font-size:8px;letter-spacing:.2em;text-transform:uppercase}.category-label h3{font:26px var(--serif);margin:5px 0}
 .story{display:grid;grid-template-columns:1.05fr .95fr;min-height:570px;background:#29251f;color:#f5f0e6}.story-image{min-height:570px}.story-image img{height:100%}.story-copy{padding:10%;display:flex;flex-direction:column;justify-content:center}.story-copy h2{font-size:clamp(38px,4.5vw,65px)}.story-copy p{font-size:12px;line-height:2;color:#c7c0b3;max-width:400px;margin:25px 0}.story-copy .cta{align-self:flex-start}
 .products{padding-top:100px}.filters{display:flex;gap:9px;flex-wrap:wrap}.catalog-note{font-size:10px;line-height:1.7;color:var(--muted);margin:18px 0 0;letter-spacing:.03em}.filter{background:transparent;border:1px solid var(--line);border-radius:30px;padding:10px 16px;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.filter.active,.filter:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.product-card{min-width:0}.product-image{height:340px;position:relative;overflow:hidden;background:#e1d8c9}.product-image img{height:100%;transition:transform .7s}.product-card:hover .product-image img{transform:scale(1.055)}.tag{position:absolute;left:13px;top:13px;background:var(--paper);padding:7px 10px;font-size:8px;letter-spacing:.14em;text-transform:uppercase}.heart{position:absolute;right:12px;top:10px;border:0;background:var(--paper);width:32px;height:32px;border-radius:50%;font-size:17px}.quick{position:absolute;bottom:12px;left:12px;right:12px;padding:13px;border:0;background:rgba(250,247,240,.95);color:#211f1a;font-size:9px;letter-spacing:.17em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:.25s}.product-card:hover .quick{opacity:1;transform:none}.product-info{padding:15px 2px}.product-info small{font-size:8px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}.product-info h3{font:19px var(--serif);font-weight:400;margin:7px 0}.price{font-size:11px;color:var(--muted)}
+.catalog-tools{display:flex;gap:12px;align-items:center;margin-top:20px;flex-wrap:wrap}.catalog-tools input,.catalog-tools select{background:transparent;border:1px solid var(--line);padding:12px 14px;color:var(--ink);font:11px var(--sans);min-width:190px}.catalog-tools span{font-size:10px;color:var(--muted);margin-left:auto}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.product-card{min-width:0}.product-image img{background:#e9e2d7}.image-credit{font-size:8px;color:var(--muted);margin-top:4px}.product-image{height:340px;position:relative;overflow:hidden;background:#e1d8c9}.product-image img{height:100%;transition:transform .7s}.product-card:hover .product-image img{transform:scale(1.055)}.tag{position:absolute;left:13px;top:13px;background:var(--paper);padding:7px 10px;font-size:8px;letter-spacing:.14em;text-transform:uppercase}.heart{position:absolute;right:12px;top:10px;border:0;background:var(--paper);width:32px;height:32px;border-radius:50%;font-size:17px}.quick{position:absolute;bottom:12px;left:12px;right:12px;padding:13px;border:0;background:rgba(250,247,240,.95);color:#211f1a;font-size:9px;letter-spacing:.17em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:.25s}.product-card:hover .quick{opacity:1;transform:none}.product-info{padding:15px 2px}.product-info small{font-size:8px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}.product-info h3{font:19px var(--serif);font-weight:400;margin:7px 0}.price{font-size:11px;color:var(--muted)}
 /* lighting studio */
 .studio{background:#ded4c2;color:#242119;padding:90px 7%}.studio .kicker{color:#80613b}.studio-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:6%;align-items:center;margin-top:40px}.studio-controls{padding:20px 0}.studio-controls h3{font:34px var(--serif);font-weight:400;margin:0 0 10px}.studio-controls p{font-size:12px;line-height:1.8;color:#625b50;max-width:400px}.control-group{border-top:1px solid rgba(40,35,26,.2);padding:22px 0}.control-title{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:15px}.swatches{display:flex;gap:10px}.swatch{border:1px solid rgba(0,0,0,.18);width:39px;height:39px;border-radius:50%;position:relative}.swatch.active:after{content:'';position:absolute;inset:5px;border:1px solid white;border-radius:50%}.swatch[data-temp="2700"]{background:#e8a94e}.swatch[data-temp="3000"]{background:#f4d28b}.swatch[data-temp="4000"]{background:#fff0d1}.swatch[data-temp="5000"]{background:#e2edff}
 input[type=range]{width:100%;accent-color:#8e6c3e}.studio-preview{height:510px;position:relative;overflow:hidden;background:#40382c}.studio-preview img{height:100%;filter:brightness(var(--brightness,.8));transition:filter .3s}.light-pool{position:absolute;inset:0;background:radial-gradient(ellipse at 54% 35%,rgba(255,213,139,var(--glow,.26)),transparent 48%);mix-blend-mode:screen;pointer-events:none;transition:.3s}.preview-caption{position:absolute;left:22px;bottom:20px;color:white;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
@@ -55,16 +55,14 @@ footer{padding:65px 7% 25px;background:#1f1e1a;color:#e9e2d5}.footer-top{display
 <div class="marquee"><span>Light is the quiet architecture of a room <b>✳</b> Form follows feeling <b>✳</b> Make space for wonder <b>✳</b> A softer kind of statement <b>✳</b></span></div>
 <section id="collections"><div class="section-head"><div><div class="kicker">Find your expression</div><h2>Lighting, by nature.</h2></div><p>From sculptural centrepieces to the smallest considered detail, find the right light for every layer of your space.</p></div>
 <div class="category-grid">
-<a class="category" href="#products" data-filter-link="Chandeliers"><img src="https://images.unsplash.com/photo-1543198126-a8ad8e47fb22?auto=format&fit=crop&w=900&q=85" alt="Statement chandelier"><div class="category-label"><small>01 / Statement</small><h3>Chandeliers ↗</h3></div></a>
-<a class="category" href="#products" data-filter-link="Wall lights"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" alt="Wall lighting"><div class="category-label"><small>02 / Accent</small><h3>Wall lights ↗</h3></div></a>
-<a class="category" href="#products" data-filter-link="Pendant lights"><img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=85" alt="Pendant lights"><div class="category-label"><small>03 / Focus</small><h3>Pendant lights ↗</h3></div></a>
-<a class="category" href="#products" data-filter-link="Floor lamps"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" alt="Floor lamp"><div class="category-label"><small>04 / Ambient</small><h3>Floor lamps ↗</h3></div></a>
+<a class="category" href="#products" data-filter-link="Chandeliers"><img src="https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp" alt="Statement chandelier"><div class="category-label"><small>01 / Statement</small><h3>Chandeliers ↗</h3></div></a>
+<a class="category" href="#products" data-filter-link="Wall lights"><img src="https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200" alt="Wall lighting"><div class="category-label"><small>02 / Accent</small><h3>Wall lights ↗</h3></div></a>
+<a class="category" href="#products" data-filter-link="Pendant lights"><img src="https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024" alt="Pendant lights"><div class="category-label"><small>03 / Focus</small><h3>Pendant lights ↗</h3></div></a>
+<a class="category" href="#products" data-filter-link="Floor lamps"><img src="https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024" alt="Floor lamp"><div class="category-label"><small>04 / Ambient</small><h3>Floor lamps ↗</h3></div></a>
 </div></section>
 <div class="story" id="journal"><div class="story-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90" alt="Architectural interior with layered warm lighting"></div><div class="story-copy"><div class="kicker">A philosophy of light</div><h2>Every room has a story. Give it a glow.</h2><p>We believe the best spaces are never lit by accident. They are shaped through contrast, warmth, shadow and the quiet confidence of a beautiful object. Lumora brings those elements together.</p><a class="cta" href="#studio">Discover our approach <span>↗</span></a></div></div>
 <section class="products" id="products"><div class="section-head"><div><div class="kicker">The Lumora edit</div><h2>Objects of illumination.</h2></div><p>Distinctive forms. Beautiful materials. A considered collection for the way you want to live.</p></div>
-<div class="filters" id="filters"><button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Chandeliers">Chandeliers</button><button class="filter" data-filter="Pendant lights">Pendants</button><button class="filter" data-filter="Wall lights">Wall lights</button><button class="filter" data-filter="Floor lamps">Floor lamps</button><button class="filter" data-filter="Table lamps">Table lamps</button><button class="filter" data-filter="Ceiling lights">Ceiling lights</button><button class="filter" data-filter="Outdoor lights">Outdoor</button><button class="filter" data-filter="Picture lights">Picture lights</button><button class="filter" data-filter="Spotlights">Spotlights</button><button class="filter" data-filter="Ceiling fans">Ceiling fans</button><button class="filter" data-filter="Artifacts">Artifacts</button></div>
-<p class="catalog-note">A growing Lumora edit · Concept listings shown for discovery; specifications, finishes, availability and final pricing are confirmed with our team.</p>
-<div class="product-grid" id="productGrid"></div></section>
+<div class="filters" id="filters"><button class="filter active" data-filter="All">All products</button><button class="filter" data-filter="Chandeliers">Chandeliers</button><button class="filter" data-filter="Pendant lights">Pendant lights</button><button class="filter" data-filter="Wall lights">Wall lights</button><button class="filter" data-filter="Floor lamps">Floor lamps</button><button class="filter" data-filter="Table lamps">Table lamps</button><button class="filter" data-filter="Ceiling lights">Ceiling lights</button><button class="filter" data-filter="Outdoor lights">Outdoor lights</button><button class="filter" data-filter="Picture lights">Picture lights</button><button class="filter" data-filter="Spotlights">Spotlights</button><button class="filter" data-filter="Ceiling fans">Ceiling fans</button><button class="filter" data-filter="Artifacts">Artifacts</button><button class="filter" data-filter="Bamboo lights">Bamboo lights</button><button class="filter" data-filter="Bedside reading lights">Bedside reading lights</button><button class="filter" data-filter="Facade lights">Facade lights</button><button class="filter" data-filter="Bollard lights">Bollard lights</button><button class="filter" data-filter="Mirror lights">Mirror lights</button><button class="filter" data-filter="Kids lighting">Kids lighting</button><button class="filter" data-filter="Temple lights">Temple lights</button><button class="filter" data-filter="Fairy lights">Fairy lights</button><button class="filter" data-filter="LED bulbs">LED bulbs</button><button class="filter" data-filter="Industrial lights">Industrial lights</button></div><div class="catalog-tools"><input id="catalogSearch" type="search" placeholder="Search 180 lighting designs…" aria-label="Search catalogue"><select id="sortProducts" aria-label="Sort products"><option value="featured">Featured</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="category">Category</option></select><span id="catalogCount">180 designs</span></div><p class="catalog-note">Curated concept catalogue for enquiry. Lumora availability, exact specifications, finishes, warranties and final quotations are confirmed before order.</p><div class="product-grid" id="productGrid"></div></section>
 <section class="studio" id="studio"><div class="kicker">Interactive experience / 01</div><h2>Find your perfect<br>kind of glow.</h2><div class="studio-layout"><div class="studio-controls"><h3>Set the scene.</h3><p>Explore how colour temperature and brightness change the mood of a room. Your light, your atmosphere.</p>
 <div class="control-group"><div class="control-title"><span>Colour temperature</span><strong id="tempLabel">3000K · Warm white</strong></div><div class="swatches"><button class="swatch" data-temp="2700" aria-label="2700 kelvin"></button><button class="swatch active" data-temp="3000" aria-label="3000 kelvin"></button><button class="swatch" data-temp="4000" aria-label="4000 kelvin"></button><button class="swatch" data-temp="5000" aria-label="5000 kelvin"></button></div></div>
 <div class="control-group"><div class="control-title"><label for="brightness">Brightness</label><strong id="brightnessLabel">75%</strong></div><input type="range" id="brightness" min="25" max="100" value="75"></div>
@@ -85,36 +83,1540 @@ footer{padding:65px 7% 25px;background:#1f1e1a;color:#e9e2d5}.footer-top{display
 <div class="toast" id="toast"></div>
 <script>
 const products=[
-{name:'Aurelia Cascade Chandelier',cat:'Chandeliers',price:'Price on request',tag:'Signature',img:'https://images.unsplash.com/photo-1543198126-a8ad8e47fb22?auto=format&fit=crop&w=900&q=85',desc:'A dramatic cascade of light designed to anchor double-height foyers, stairwells and generous living spaces.'},
-{name:'Seraphine Crystal Chandelier',cat:'Chandeliers',price:'Price on request',tag:'Statement',img:'https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=85',desc:'A luminous centrepiece with layered sparkle and a timeless silhouette for formal interiors.'},
-{name:'Liora Linear Dining Chandelier',cat:'Chandeliers',price:'Price on request',tag:'Dining edit',img:'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85',desc:'An elongated lighting statement made for dining tables, kitchen islands and contemporary entertaining.'},
-{name:'Solenne Glass Pendant',cat:'Pendant lights',price:'Price on request',tag:'New arrival',img:'https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=85',desc:'A refined glass pendant that creates a soft pool of light over a breakfast counter or intimate corner.'},
-{name:'Aster Sculptural Pendant',cat:'Pendant lights',price:'Price on request',tag:'Sculptural',img:'https://images.unsplash.com/photo-1543198126-a8ad8e47fb22?auto=format&fit=crop&w=900&q=85',desc:'A bold, sculptural form for spaces that call for a little more personality overhead.'},
-{name:'Morrow Cluster Pendant',cat:'Pendant lights',price:'Price on request',tag:'Layered light',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',desc:'A multi-drop composition that brings rhythm and visual depth to staircases and double-height spaces.'},
-{name:'Forma Architectural Sconce',cat:'Wall lights',price:'Price on request',tag:'Modern classic',img:'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85',desc:'A pared-back wall fixture that layers the room with a considered wash of indirect illumination.'},
-{name:'Halo Alabaster Wall Light',cat:'Wall lights',price:'Price on request',tag:'Soft glow',img:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85',desc:'A diffused accent light with a calm architectural presence for bedrooms and quiet hallways.'},
-{name:'Arc Swing-Arm Sconce',cat:'Wall lights',price:'Price on request',tag:'Adjustable',img:'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85',desc:'A flexible bedside or reading light that balances practical movement with a clean silhouette.'},
-{name:'Noir Arc Floor Lamp',cat:'Floor lamps',price:'Price on request',tag:'Bestseller edit',img:'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85',desc:'A confident arched silhouette that adds sculptural character and ambient light beside a sofa.'},
-{name:'Mira Reading Floor Lamp',cat:'Floor lamps',price:'Price on request',tag:'Reading light',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',desc:'A focused companion for reading corners, studies and slow evenings.'},
-{name:'Aurette Ceramic Table Lamp',cat:'Table lamps',price:'Price on request',tag:'Artisan mood',img:'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85',desc:'A tactile base and softly diffused shade create an inviting bedside or console-table accent.'},
-{name:'Vela Glass Table Lamp',cat:'Table lamps',price:'Price on request',tag:'Decorative',img:'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85',desc:'A decorative glass silhouette that brings a warm, collected feel to side tables and shelves.'},
-{name:'Linea Flush Ceiling Light',cat:'Ceiling lights',price:'Price on request',tag:'Low profile',img:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85',desc:'A discreet ceiling fixture for rooms where clean lines and comfortable general illumination matter.'},
-{name:'Orbit LED Ceiling Light',cat:'Ceiling lights',price:'Price on request',tag:'Contemporary',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',desc:'A contemporary geometric ceiling fitting for modern bedrooms, lounges and passageways.'},
-{name:'Terra Outdoor Wall Lantern',cat:'Outdoor lights',price:'Price on request',tag:'Exterior edit',img:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85',desc:'A welcoming exterior lantern concept for entrances, verandas and covered outdoor walls.'},
-{name:'Pathway Bollard Light',cat:'Outdoor lights',price:'Price on request',tag:'Landscape',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',desc:'A low-level landscape light concept for garden paths, boundary planting and outdoor circulation.'},
-{name:'Gallery Beam Picture Light',cat:'Picture lights',price:'Price on request',tag:'Gallery edit',img:'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85',desc:'A focused linear accent designed to bring artwork, photographs and feature walls into view.'},
-{name:'Axis Adjustable Spotlight',cat:'Spotlights',price:'Price on request',tag:'Architectural',img:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85',desc:'A directional spotlight concept for highlighting textures, display shelves and architectural details.'},
-{name:'Magnetic Track Spot System',cat:'Spotlights',price:'Price on request',tag:'Flexible system',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',desc:'A modular track-lighting concept for adaptable accent and task lighting in residential or commercial interiors.'},
-{name:'Aero Silent Ceiling Fan',cat:'Ceiling fans',price:'Price on request',tag:'Air + light',img:'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85',desc:'A clean-lined ceiling fan concept for interiors that value understated form and everyday comfort.'},
-{name:'Sculpture No. 01',cat:'Artifacts',price:'Price on request',tag:'Decor object',img:'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85',desc:'A sculptural decorative accent selected to complement statement lighting and curated interiors.'}
+  {
+    "name": "Aurelia Crystal Cascade",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Aurelia Crystal Cascade from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Seraphine Tiered Crystal",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Seraphine Tiered Crystal from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Liora Linear Dining",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Liora Linear Dining from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Celeste Empire",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Celeste Empire from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Opaline Globe Cluster",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Opaline Globe Cluster from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aurette Brass Branch",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Aurette Brass Branch from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solstice Spiral",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Solstice Spiral from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Milan Raindrop",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Milan Raindrop from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nocturne Ring",
+    "cat": "Chandeliers",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/thumbnail/1ee6ccc8dc1fa109e5f48baf687513bf/jak-wyczyscic-zyrandol-z-krysztalkami-bez-smug-i-zniszczen.webp",
+    "desc": "Nocturne Ring from the Lumora chandeliers edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solenne Glass Dome",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Solenne Glass Dome from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aster Sculptural Dome",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Aster Sculptural Dome from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Morrow Cluster Drop",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Morrow Cluster Drop from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Forma Timber Pendant",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Forma Timber Pendant from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Halo Opal Globe",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Halo Opal Globe from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cove Ribbed Glass",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Cove Ribbed Glass from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Noma Woven Pendant",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Noma Woven Pendant from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Sora Linear Pendant",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Sora Linear Pendant from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Vela Ceramic Pendant",
+    "cat": "Pendant lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Vela Ceramic Pendant from the Lumora pendant lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Forma Double Globe Sconce",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Forma Double Globe Sconce from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Halo Alabaster Sconce",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Halo Alabaster Sconce from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Arc Swing-Arm Sconce",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Arc Swing-Arm Sconce from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Lumi Ribbed Glass Sconce",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Lumi Ribbed Glass Sconce from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cleo Brass Tube",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Cleo Brass Tube from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Oria Up-Down Light",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Oria Up-Down Light from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nero Picture Sconce",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Nero Picture Sconce from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Bedside Wall Light",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Mira Bedside Wall Light from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Dune Ceramic Sconce",
+    "cat": "Wall lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Dune Ceramic Sconce from the Lumora wall lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Noir Arc Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Noir Arc Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Reading Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Mira Reading Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Trance Globe Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Trance Globe Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Apex Textured Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Apex Textured Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Sculptural Halo Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Sculptural Halo Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linea Minimal Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Linea Minimal Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Oria Tripod Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Oria Tripod Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Vallauris Ceramic Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Vallauris Ceramic Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Ember Column Floor Lamp",
+    "cat": "Floor lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://midinmod.com/cdn/shop/files/midinmod-trance-floor-lamp-13.jpg?v=1773401232&width=1024",
+    "desc": "Ember Column Floor Lamp from the Lumora floor lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aurette Ceramic Table Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Aurette Ceramic Table Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Vela Glass Table Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Vela Glass Table Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mila Linen Shade Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Mila Linen Shade Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solis Travertine Table Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Solis Travertine Table Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nora Mushroom Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Nora Mushroom Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cleo Brass Desk Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Cleo Brass Desk Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Dune Sculpted Table Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Dune Sculpted Table Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Opal Bedside Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Opal Bedside Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Portable Table Lamp",
+    "cat": "Table lamps",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://media.4rgos.it/i/Argos/4880006_R_Z001C",
+    "desc": "Mira Portable Table Lamp from the Lumora table lamps edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linea Flush Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Linea Flush Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Orbit LED Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Orbit LED Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Halo Surface Mount",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Halo Surface Mount from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Algar Gold Trim Flush Mount",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Algar Gold Trim Flush Mount from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nova Disc Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Nova Disc Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aero Minimal Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Aero Minimal Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cove Opal Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Cove Opal Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solis Ring Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Solis Ring Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Low-Profile Ceiling Light",
+    "cat": "Ceiling lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Mira Low-Profile Ceiling Light from the Lumora ceiling lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Terra Outdoor Wall Lantern",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Terra Outdoor Wall Lantern from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Pathway Bollard Light",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Pathway Bollard Light from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Garden Post Lantern",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Garden Post Lantern from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Veranda Coach Light",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Veranda Coach Light from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Facade Up-Down Light",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Facade Up-Down Light from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Gate Pillar Lantern",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Gate Pillar Lantern from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Courtyard Wall Lantern",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Courtyard Wall Lantern from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Lawn Marker Light",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Lawn Marker Light from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Deck Step Light",
+    "cat": "Outdoor lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Deck Step Light from the Lumora outdoor lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Gallery Beam Picture Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Gallery Beam Picture Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Atelier Brass Picture Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Atelier Brass Picture Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Muse Slim Art Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Muse Slim Art Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Frame LED Picture Bar",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Frame LED Picture Bar from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Gallery Adjustable Picture Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Gallery Adjustable Picture Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Louvre Antique Brass Art Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Louvre Antique Brass Art Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Studio Picture Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Studio Picture Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Portrait Rechargeable Picture Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Portrait Rechargeable Picture Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Canvas Linear Art Light",
+    "cat": "Picture lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Canvas Linear Art Light from the Lumora picture lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Axis Adjustable Spotlight",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Axis Adjustable Spotlight from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Magnetic Track Spot System",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Magnetic Track Spot System from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Deep Recessed COB Spot",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Deep Recessed COB Spot from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cylinder Track Spotlight",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Cylinder Track Spotlight from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Trimless Mini Spotlight",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Trimless Mini Spotlight from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Gimbal Accent Spot",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Gimbal Accent Spot from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linear Track Module",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Linear Track Module from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Surface Mounted Spot",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Surface Mounted Spot from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Gallery Beam Track Head",
+    "cat": "Spotlights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Gallery Beam Track Head from the Lumora spotlights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aero Silent Ceiling Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Aero Silent Ceiling Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Breeze Walnut Blade Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Breeze Walnut Blade Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Halo Integrated Fan Light",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Halo Integrated Fan Light from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aero 3-Blade Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Aero 3-Blade Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Luma Low-Profile Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Luma Low-Profile Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nordic Wood Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Nordic Wood Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solis DC Ceiling Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Solis DC Ceiling Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Orbit Modern Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Orbit Modern Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mistral Designer Fan",
+    "cat": "Ceiling fans",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://ollyri.com/cdn/shop/files/modern-wood-6-speed-variable-frequency-fan-light-701064.jpg?v=1760890909&width=600",
+    "desc": "Mistral Designer Fan from the Lumora ceiling fans edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Sculpture No. 01",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Sculpture No. 01 from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aurum Radial Disc Object",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Aurum Radial Disc Object from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Orbit Abstract Sculpture",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Orbit Abstract Sculpture from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Monolith Decorative Object",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Monolith Decorative Object from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Arc Metal Sculpture",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Arc Metal Sculpture from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solstice Table Art",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Solstice Table Art from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Forma Textured Object",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Forma Textured Object from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Noma Sculptural Accent",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Noma Sculptural Accent from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Eclipse Decorative Form",
+    "cat": "Artifacts",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://camdenandco.co.uk/cdn/shop/files/Artemis_Black_and_Bronze_Disc_Sculpture_Camden_Co_2048x.png?v=1734604268",
+    "desc": "Eclipse Decorative Form from the Lumora artifacts edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Bamboo Weave Pendant",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Bamboo Weave Pendant from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Rattan Dome Hanging Light",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Rattan Dome Hanging Light from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Natura Woven Basket Pendant",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Natura Woven Basket Pendant from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Bali Cane Cluster",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Bali Cane Cluster from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Sora Bamboo Cone",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Sora Bamboo Cone from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Tala Woven Drum",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Tala Woven Drum from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Cane Pendant",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Mira Cane Pendant from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Luma Rattan Globe",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Luma Rattan Globe from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nami Natural Fibre Pendant",
+    "cat": "Bamboo lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Nami Natural Fibre Pendant from the Lumora bamboo lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Pivot Bedside Reading Light",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Pivot Bedside Reading Light from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Hotel Swing Arm Reader",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Hotel Swing Arm Reader from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Halo Bedside Sconce",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Halo Bedside Sconce from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cove Reading Wall Light",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Cove Reading Wall Light from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linea Bedside Tube",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Linea Bedside Tube from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Adjustable Reader",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Mira Adjustable Reader from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nero Bedside Spotlight",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Nero Bedside Spotlight from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Luma USB Reading Light",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Luma USB Reading Light from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Forma Headboard Light",
+    "cat": "Bedside reading lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://lemaylightings.com/cdn/shop/files/6610031H168_BG250513.jpg?crop=center&height=1200&v=1773826533&width=1200",
+    "desc": "Forma Headboard Light from the Lumora bedside reading lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Terra Facade Washer",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Terra Facade Washer from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Architectural Up-Down Facade Light",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Architectural Up-Down Facade Light from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linear Wall Grazer",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Linear Wall Grazer from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Pillar Accent Light",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Pillar Accent Light from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nero Exterior Cylinder",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Nero Exterior Cylinder from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Luma Building Washer",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Luma Building Washer from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solis Facade Bar",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Solis Facade Bar from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Oria Exterior Sconce",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Oria Exterior Sconce from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Axis Wall Grazer",
+    "cat": "Facade lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Axis Wall Grazer from the Lumora facade lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Pathway Bollard One",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Pathway Bollard One from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Terra Garden Bollard",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Terra Garden Bollard from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nero Square Bollard",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Nero Square Bollard from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linea Path Marker",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Linea Path Marker from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aero Low Bollard",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Aero Low Bollard from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Oria Garden Post",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Oria Garden Post from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Walkway Light",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Mira Walkway Light from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solis Landscape Bollard",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Solis Landscape Bollard from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Forma Courtyard Bollard",
+    "cat": "Bollard lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Forma Courtyard Bollard from the Lumora bollard lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Halo Mirror Bar",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Halo Mirror Bar from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cleo Vanity Light",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Cleo Vanity Light from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linea Bathroom Mirror Light",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Linea Bathroom Mirror Light from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Opal Vertical Mirror Sconce",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Opal Vertical Mirror Sconce from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Forma Backlit Mirror Bar",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Forma Backlit Mirror Bar from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Mira Makeup Light",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Mira Makeup Light from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nero Mirror Tube",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Nero Mirror Tube from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solis Vanity Bar",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Solis Vanity Bar from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Luma IP44 Mirror Light",
+    "cat": "Mirror lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://www.housingunits.co.uk/media/catalog/product/cache/6988f987dc3394f24496d57c2f3e330c/5/c/5cedc6d93b2e782b6836e02bdc3aa6be_1.jpg",
+    "desc": "Luma IP44 Mirror Light from the Lumora mirror lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cloud Kids Pendant",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Cloud Kids Pendant from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Moon Nursery Ceiling Light",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Moon Nursery Ceiling Light from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Little Star Table Lamp",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Little Star Table Lamp from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Orbit Kids Wall Light",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Orbit Kids Wall Light from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Rocket Bedroom Pendant",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Rocket Bedroom Pendant from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cloud Bedside Lamp",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Cloud Bedside Lamp from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Rainbow Ceiling Light",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Rainbow Ceiling Light from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Animal Friends Night Light",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Animal Friends Night Light from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nova Kids Desk Lamp",
+    "cat": "Kids lighting",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Nova Kids Desk Lamp from the Lumora kids lighting edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Aaradhya Brass Hanging Light",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Aaradhya Brass Hanging Light from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Diya Temple Pendant",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Diya Temple Pendant from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Shubha Pooja Wall Light",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Shubha Pooja Wall Light from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Kavya Brass Deepam",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Kavya Brass Deepam from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Ananta Temple Ceiling Light",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Ananta Temple Ceiling Light from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Veda Prayer Room Sconce",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Veda Prayer Room Sconce from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Ira Lotus Hanging Light",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Ira Lotus Hanging Light from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Prana Temple Lamp",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Prana Temple Lamp from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Divya Brass Bell Pendant",
+    "cat": "Temple lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://serenza-living.com/cdn/shop/files/Nordic_Wooden_Dome_Pendant_Light_-_3.png?v=1763713208&width=1024",
+    "desc": "Divya Brass Bell Pendant from the Lumora temple lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Starlit Curtain Fairy Lights",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Starlit Curtain Fairy Lights from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Warm Micro LED String",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Warm Micro LED String from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Garden Festoon String",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Garden Festoon String from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Twinkle Canopy Lights",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Twinkle Canopy Lights from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Balcony Fairy String",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Balcony Fairy String from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Copper Wire Fairy Lights",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Copper Wire Fairy Lights from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Outdoor Globe String",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Outdoor Globe String from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Festive Icicle Lights",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Festive Icicle Lights from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Solar Garden Fairy Lights",
+    "cat": "Fairy lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://meshkati.sa/media/wysiwyg/package565.jpeg",
+    "desc": "Solar Garden Fairy Lights from the Lumora fairy lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Luma A60 LED Bulb",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Luma A60 LED Bulb from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Warm Globe LED Bulb",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Warm Globe LED Bulb from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Vintage Filament LED",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Vintage Filament LED from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "GU10 COB LED Lamp",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "GU10 COB LED Lamp from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "G9 Capsule LED",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "G9 Capsule LED from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Dimmable Candle LED",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Dimmable Candle LED from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "T-Bulb LED",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "T-Bulb LED from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Smart Tunable LED Bulb",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "Smart Tunable LED Bulb from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "MR16 LED Spotlight Bulb",
+    "cat": "LED bulbs",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://assets.weimgs.com/weimgs/rk/images/wcm/products/202544/0285/matthews-flush-mount-12-16-o.jpg",
+    "desc": "MR16 LED Spotlight Bulb from the Lumora led bulbs edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Foundry Industrial Pendant",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Lumora edit",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Foundry Industrial Pendant from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Warehouse Dome Highbay",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "New collection",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Warehouse Dome Highbay from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Nero Industrial Wall Light",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Nero Industrial Wall Light from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Linear Batten LED",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Linear Batten LED from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Track Bay Industrial Spot",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Track Bay Industrial Spot from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Factory UFO Highbay",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Factory UFO Highbay from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Workshop Task Light",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Workshop Task Light from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Cage Guard Pendant",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Cage Guard Pendant from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  },
+  {
+    "name": "Commercial Panel Light",
+    "cat": "Industrial lights",
+    "price": "Price on request",
+    "tag": "Made for considered spaces",
+    "img": "https://cdn.mohd.it/cdn-cgi/image/width%3D800%2Cformat%3Dauto/media/catalog/product/i/m/image-165.jpg",
+    "desc": "Commercial Panel Light from the Lumora industrial lights edit. A design-led lighting option for residential and selected commercial spaces. Ask our team to confirm available finishes, dimensions, light source, colour temperature, IP rating and lead time."
+  }
 ];
 let cart=[],wishes=[],currentProduct=null;
 const grid=document.getElementById('productGrid');
-function renderProducts(filter='All',query=''){grid.innerHTML='';products.filter(p=>(filter==='All'||p.cat===filter)&&(!query||(p.name+' '+p.cat).toLowerCase().includes(query.toLowerCase()))).forEach((p)=>{const i=products.indexOf(p);const card=document.createElement('article');card.className='product-card';card.innerHTML='<div class="product-image"><img src="'+p.img+'" alt="'+p.name+'" loading="lazy"><span class="tag">'+p.tag+'</span><button class="heart" data-wish="'+i+'" aria-label="Add to wishlist">'+(wishes.includes(i)?'♥':'♡')+'</button><button class="quick" data-quick="'+i+'">Discover this piece ↗</button></div><div class="product-info"><small>'+p.cat+'</small><h3>'+p.name+'</h3><div class="price">'+p.price+'</div></div>';grid.appendChild(card)});document.getElementById('wishCount').textContent=wishes.length}
+let activeFilter='All',searchTerm='',sortMode='featured',visibleLimit=24;
+function renderProducts(){
+ let list=products.filter(p=>(activeFilter==='All'||p.cat===activeFilter)&&(!searchTerm||(p.name+' '+p.cat+' '+p.desc).toLowerCase().includes(searchTerm)));
+ if(sortMode==='az')list.sort((a,b)=>a.name.localeCompare(b.name));
+ if(sortMode==='za')list.sort((a,b)=>b.name.localeCompare(a.name));
+ if(sortMode==='category')list.sort((a,b)=>a.cat.localeCompare(b.cat)||a.name.localeCompare(b.name));
+ const shown=list.slice(0,visibleLimit);grid.innerHTML='';
+ shown.forEach(p=>{const i=products.indexOf(p);const card=document.createElement('article');card.className='product-card';card.innerHTML='<div class="product-image"><img src="'+p.img+'" alt="'+p.name+'" loading="lazy"><span class="tag">'+p.tag+'</span><button class="heart" data-wish="'+i+'" aria-label="Add to wishlist">'+(wishes.includes(i)?'♥':'♡')+'</button><button class="quick" data-quick="'+i+'">View details ↗</button></div><div class="product-info"><small>'+p.cat+'</small><h3>'+p.name+'</h3><div class="price">'+p.price+'</div></div>';grid.appendChild(card)});
+ document.getElementById('wishCount').textContent=wishes.length;
+ document.getElementById('catalogCount').textContent='Showing '+shown.length+' of '+list.length+' designs';
+ let more=document.getElementById('loadMore');if(more)more.remove();
+ if(shown.length<list.length){more=document.createElement('button');more.id='loadMore';more.className='solid-btn';more.textContent='Load more designs';more.onclick=()=>{visibleLimit+=24;renderProducts()};grid.after(more)}
+}
 renderProducts();
-document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x===b));renderProducts(b.dataset.filter)});
-document.querySelectorAll('[data-filter-link]').forEach(a=>a.addEventListener('click',()=>{const f=a.dataset.filterLink;document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter===f));renderProducts(f)}));
-grid.addEventListener('click',e=>{const w=e.target.closest('[data-wish]');if(w){const i=+w.dataset.wish;wishes=wishes.includes(i)?wishes.filter(x=>x!==i):[...wishes,i];renderProducts(document.querySelector('.filter.active')?.dataset.filter||'All');toast(wishes.includes(i)?'Saved to your wishlist':'Removed from wishlist')}const q=e.target.closest('[data-quick]');if(q)openProduct(+q.dataset.quick)});
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;activeFilter=b.dataset.filter;visibleLimit=24;document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x===b));renderProducts()});
+document.getElementById('catalogSearch').addEventListener('input',e=>{searchTerm=e.target.value.trim().toLowerCase();visibleLimit=24;renderProducts()});
+document.getElementById('sortProducts').addEventListener('change',e=>{sortMode=e.target.value;renderProducts()});
+document.querySelectorAll('[data-filter-link]').forEach(a=>a.addEventListener('click',()=>{activeFilter=a.dataset.filterLink;document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter===activeFilter));renderProducts();}));
+grid.addEventListener('click',e=>{const w=e.target.closest('[data-wish]');if(w){const i=+w.dataset.wish;wishes=wishes.includes(i)?wishes.filter(x=>x!==i):[...wishes,i];renderProducts();toast(wishes.includes(i)?'Saved to your wishlist':'Removed from wishlist')}const q=e.target.closest('[data-quick]');if(q)openProduct(+q.dataset.quick)});
 function openProduct(i){currentProduct=i;const p=products[i];document.getElementById('modalImage').src=p.img;document.getElementById('modalImage').alt=p.name;document.getElementById('modalTitle').textContent=p.name;document.getElementById('modalPrice').textContent=p.price;document.getElementById('modalDesc').textContent=p.desc;document.getElementById('quickOverlay').classList.add('show')}
 document.getElementById('modalClose').onclick=()=>document.getElementById('quickOverlay').classList.remove('show');document.getElementById('quickOverlay').onclick=e=>{if(e.target.id==='quickOverlay')e.currentTarget.classList.remove('show')};
 function addCart(i){cart.push(i);document.getElementById('cartCount').textContent=cart.length;document.getElementById('quickOverlay').classList.remove('show');toast('Added to your bag')}
@@ -124,7 +1626,7 @@ const drawer=document.getElementById('drawer');function openDrawer(type){documen
 document.getElementById('cartBtn').onclick=()=>openDrawer('cart');document.getElementById('wishlistBtn').onclick=()=>openDrawer('wish');document.getElementById('drawerClose').onclick=()=>drawer.classList.remove('open');
 document.getElementById('themeBtn').onclick=()=>{document.body.classList.toggle('dark');toast(document.body.classList.contains('dark')?'Dark ambience enabled':'Light ambience enabled')};
 document.getElementById('menuToggle').onclick=()=>document.getElementById('nav').classList.toggle('open');document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
-document.getElementById('searchBtn').onclick=()=>{const q=prompt('What kind of light are you looking for?');if(q!==null){document.getElementById('products').scrollIntoView();renderProducts('All',q);document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter==='All'));if(!grid.children.length)toast('No pieces found. Try another search.')}};
+document.getElementById('searchBtn').onclick=()=>{const q=prompt('What kind of light are you looking for?');if(q!==null){document.getElementById('products').scrollIntoView();activeFilter='All';searchTerm=q.toLowerCase();document.getElementById('catalogSearch').value=q;visibleLimit=24;document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter==='All'));renderProducts();if(!grid.children.length)toast('No pieces found. Try another search.')}};
 const tempNames={'2700':'2700K · Candle warmth','3000':'3000K · Warm white','4000':'4000K · Neutral white','5000':'5000K · Cool daylight'};
 document.querySelectorAll('[data-temp]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-temp]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('tempLabel').textContent=tempNames[b.dataset.temp];const c={'2700':'rgba(255,157,63,.38)','3000':'rgba(255,197,103,.27)','4000':'rgba(255,239,209,.16)','5000':'rgba(196,220,255,.2)'};document.getElementById('lightPool').style.background='radial-gradient(ellipse at 54% 35%,'+c[b.dataset.temp]+',transparent 48%)'});
 document.getElementById('brightness').oninput=e=>{const v=e.target.value;document.getElementById('brightnessLabel').textContent=v+'%';document.getElementById('studioImage').style.filter='brightness('+(0.38+v/160)+')';document.getElementById('lightPool').style.opacity=v/100};
